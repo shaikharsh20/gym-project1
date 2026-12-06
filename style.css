@@ -1,0 +1,424 @@
+/* =========================================================
+   IronPulse Gym - Shared External Stylesheet (style.css)
+   Written with clean, easy-to-understand CSS for BCA Sem 1
+   ========================================================= */
+
+/* 1. Reset default browser margins & paddings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Base Body Styling */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #0f172a; /* Dark slate background */
+    color: #f1f5f9;            /* Light text for high contrast */
+    line-height: 1.6;
+}
+
+/* 3. Reusable Centered Container */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* 4. Header & Navigation Bar (Flexbox) */
+header {
+    background-color: #1e293b;
+    border-bottom: 3px solid #f97316; /* Energetic orange accent */
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #ffffff;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #f97316;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #cbd5e1;
+    font-weight: 600;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    background-color: #f97316;
+    color: #ffffff;
+}
+
+/* 5. Hero Section (Used on Home Page) */
+.hero {
+    /* Dark gradient overlay makes white text easy to read over the image */
+    background-image: linear-gradient(rgba(15, 23, 42, 0.72), rgba(15, 23, 42, 0.85)),
+                      url('../images/hero-gym.jpg');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 110px 20px;
+}
+
+.hero h1 {
+    font-size: 46px;
+    color: #ffffff;
+    margin-bottom: 16px;
+}
+
+.hero h1 span {
+    color: #f97316;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #e2e8f0;
+    max-width: 650px;
+    margin: 0 auto 28px auto;
+}
+
+/* 6. Page Banner (Used on Inner Pages) */
+.page-banner {
+    background-color: #1e293b;
+    text-align: center;
+    padding: 50px 20px;
+    border-bottom: 1px solid #334155;
+}
+
+.page-banner h1 {
+    font-size: 36px;
+    color: #f97316;
+    margin-bottom: 10px;
+}
+
+.page-banner p {
+    color: #cbd5e1;
+    font-size: 16px;
+}
+
+/* 7. Buttons */
+.btn {
+    display: inline-block;
+    background-color: #f97316;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 26px;
+    border-radius: 6px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn:hover {
+    background-color: #ea580c;
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    background-color: transparent;
+    border: 2px solid #f97316;
+    color: #f97316;
+    margin-left: 10px;
+}
+
+.btn-outline:hover {
+    background-color: #f97316;
+    color: #ffffff;
+}
+
+/* 8. Sections & Headings */
+.section {
+    padding: 60px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 30px;
+    color: #ffffff;
+    margin-bottom: 12px;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #94a3b8;
+    margin-bottom: 40px;
+}
+
+/* 9. Flexbox Card Layout */
+.card-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+}
+
+.card {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    overflow: hidden;
+    flex: 1 1 300px;
+    max-width: 350px;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #f97316;
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    object-position: center 20%;
+    display: block;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-body h3 {
+    font-size: 20px;
+    color: #f97316;
+    margin-bottom: 10px;
+}
+
+.card-body p {
+    color: #cbd5e1;
+    font-size: 15px;
+}
+
+/* 10. Split Two-Column Layout (About Page & Contact Page) */
+.split-box {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+    align-items: center;
+}
+
+.split-text {
+    flex: 1 1 320px;
+}
+
+.split-text h2 {
+    font-size: 28px;
+    color: #f97316;
+    margin-bottom: 14px;
+}
+
+.split-text p {
+    color: #cbd5e1;
+    margin-bottom: 15px;
+}
+
+.split-image {
+    flex: 1 1 320px;
+}
+
+.split-image img {
+    width: 100%;
+    border-radius: 10px;
+    border: 2px solid #334155;
+    display: block;
+}
+
+/* Styled Bullet List */
+.feature-list {
+    list-style-position: inside;
+    color: #e2e8f0;
+    margin-top: 10px;
+}
+
+.feature-list li {
+    margin-bottom: 8px;
+}
+
+/* 11. HTML Table Styling (Class Schedule & Plan Comparison) */
+.table-wrapper {
+    overflow-x: auto; /* Allows scrolling on small screens */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #1e293b;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 14px 16px;
+    text-align: left;
+    border-bottom: 1px solid #334155;
+}
+
+th {
+    background-color: #f97316;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+tr:nth-child(even) {
+    background-color: #162032;
+}
+
+tr:hover {
+    background-color: #273549;
+}
+
+/* 12. Membership Pricing Cards */
+.plan-card {
+    background-color: #1e293b;
+    border: 2px solid #334155;
+    border-radius: 10px;
+    padding: 30px 24px;
+    flex: 1 1 280px;
+    max-width: 340px;
+    text-align: center;
+}
+
+.plan-card.popular {
+    border-color: #f97316;
+    background-color: #243047;
+}
+
+.badge {
+    display: inline-block;
+    background-color: #f97316;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+.plan-card h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 36px;
+    font-weight: bold;
+    color: #f97316;
+    margin-bottom: 18px;
+}
+
+.price span {
+    font-size: 15px;
+    color: #94a3b8;
+    font-weight: normal;
+}
+
+.plan-features {
+    list-style: none;
+    margin-bottom: 24px;
+    text-align: left;
+}
+
+.plan-features li {
+    padding: 8px 0;
+    border-bottom: 1px solid #334155;
+    color: #cbd5e1;
+}
+
+/* 13. Contact & Registration Form */
+.form-box {
+    background-color: #1e293b;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #334155;
+    flex: 1 1 350px;
+}
+
+.form-box h2 {
+    color: #f97316;
+    margin-bottom: 18px;
+}
+
+.contact-photo {
+    width: 100%;
+    border-radius: 10px;
+    border: 2px solid #334155;
+    margin-top: 24px;
+    display: block;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #e2e8f0;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: 1px solid #475569;
+    background-color: #0f172a;
+    color: #ffffff;
+    font-size: 15px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #f97316;
+}
+
+/* 14. Footer */
+footer {
+    background-color: #0b1120;
+    text-align: center;
+    padding: 25px 15px;
+    border-top: 2px solid #1e293b;
+    color: #94a3b8;
+    margin-top: 40px;
+}
+
+footer span {
+    color: #f97316;
+    font-weight: bold;
+}

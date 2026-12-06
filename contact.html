@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IronPulse Gym | Contact &amp; Join</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ===== HEADER & NAVIGATION BAR ===== -->
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="logo">Iron<span>Pulse</span> Gym</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="membership.html">Membership</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== PAGE TITLE BANNER ===== -->
+    <section class="page-banner">
+        <div class="container">
+            <h1>Join IronPulse Gym</h1>
+            <p>Fill out the registration form below to book a free 1-day trial session.</p>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT FORM & GYM INFO ===== -->
+    <section class="section">
+        <div class="container split-box">
+
+            <!-- HTML Form Section -->
+            <div class="form-box">
+                <h2>Member Registration Form</h2>
+
+                <!-- Simple onsubmit JavaScript alert so user gets feedback without a backend server -->
+                <form action="#" method="post" onsubmit="alert('Thank you! Your trial request has been submitted.'); return false;">
+                    <div class="form-group">
+                        <label for="fullname">Full Name:</label>
+                        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address:</label>
+                        <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number:</label>
+                        <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="plan">Select Membership Plan:</label>
+                        <select id="plan" name="plan">
+                            <option value="basic">Basic - &#8377;999 / month</option>
+                            <option value="pro" selected>Pro Fitness - &#8377;1,799 / month</option>
+                            <option value="elite">Elite Coaching - &#8377;2,999 / month</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="goal">Fitness Goal / Message:</label>
+                        <textarea id="goal" name="goal" rows="4" placeholder="Tell us your goal (weight loss, muscle gain, stamina)..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn">Submit Registration</button>
+                </form>
+            </div>
+
+            <!-- Gym Address & Timings -->
+            <div class="split-text">
+                <h2>Visit Our Gym</h2>
+                <p>Have questions about equipment or batch timings? Walk in anytime during working hours!</p>
+
+                <ul class="feature-list">
+                    <li><strong>Address:</strong> 2nd Floor, Star Plaza, MG Road</li>
+                    <li><strong>Phone:</strong> +91 98765 43210</li>
+                    <li><strong>Email:</strong> info@ironpulsegym.com</li>
+                    <li><strong>Morning Hours:</strong> 5:30 AM – 11:00 AM</li>
+                    <li><strong>Evening Hours:</strong> 4:00 PM – 10:00 PM</li>
+                    <li><strong>Sunday:</strong> 7:00 AM – 12:00 PM</li>
+                </ul>
+
+                <img src="images/yoga.jpg" alt="IronPulse Gym Studio" class="contact-photo">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p>&copy; 2026 <span>IronPulse Gym</span> | Designed for BCA Sem 1 Web Project</p>
+    </footer>
+
+</body>
+</html>
