@@ -1,16 +1,9 @@
-/* =========================================================
-   IronPulse Gym - Shared External Stylesheet (style.css)
-   Written with clean CSS & simple color names for BCA Sem 1
-   ========================================================= */
-
-/* 1. Reset default browser margins & paddings */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* 2. Base Body Styling */
 body {
     font-family: 'Segoe UI', Arial, sans-serif;
     background-color: black;
@@ -18,14 +11,12 @@ body {
     line-height: 1.6;
 }
 
-/* 3. Reusable Centered Container */
 .container {
     width: 90%;
     max-width: 1100px;
     margin: 0 auto;
 }
 
-/* 4. Header & Navigation Bar (Flexbox) */
 header {
     background-color: darkslategray;
     border-bottom: 3px solid orangered;
@@ -77,9 +68,7 @@ header {
     color: white;
 }
 
-/* 5. Hero Section (Used on Home Page) */
 .hero {
-    /* Semi-transparent black overlay makes white text easy to read over the image */
     background-image: linear-gradient(rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.85)),
                       url('../images/hero-gym.jpg');
     background-size: cover;
@@ -105,7 +94,6 @@ header {
     margin: 0 auto 28px auto;
 }
 
-/* 6. Page Banner (Used on Inner Pages) */
 .page-banner {
     background-color: darkslategray;
     text-align: center;
@@ -124,7 +112,6 @@ header {
     font-size: 16px;
 }
 
-/* 7. Buttons */
 .btn {
     display: inline-block;
     background-color: orangered;
@@ -157,7 +144,6 @@ header {
     color: white;
 }
 
-/* 8. Sections & Headings */
 .section {
     padding: 60px 0;
 }
@@ -175,7 +161,6 @@ header {
     margin-bottom: 40px;
 }
 
-/* 9. Flexbox Card Layout */
 .card-row {
     display: flex;
     flex-wrap: wrap;
@@ -221,7 +206,6 @@ header {
     font-size: 15px;
 }
 
-/* 10. Split Two-Column Layout (About Page & Contact Page) */
 .split-box {
     display: flex;
     flex-wrap: wrap;
@@ -255,7 +239,6 @@ header {
     display: block;
 }
 
-/* Styled Bullet List */
 .feature-list {
     list-style-position: inside;
     color: white;
@@ -266,9 +249,8 @@ header {
     margin-bottom: 8px;
 }
 
-/* 11. HTML Table Styling (Class Schedule & Plan Comparison) */
 .table-wrapper {
-    overflow-x: auto; /* Allows scrolling on small screens */
+    overflow-x: auto;
 }
 
 table {
@@ -299,7 +281,6 @@ tr:hover {
     background-color: dimgray;
 }
 
-/* 12. Membership Pricing Cards */
 .plan-card {
     background-color: darkslategray;
     border: 2px solid gray;
@@ -357,7 +338,6 @@ tr:hover {
     color: lightgray;
 }
 
-/* 13. Contact & Registration Form */
 .form-box {
     background-color: darkslategray;
     padding: 30px;
@@ -409,7 +389,6 @@ tr:hover {
     border-color: orangered;
 }
 
-/* 14. Footer */
 footer {
     background-color: black;
     text-align: center;
