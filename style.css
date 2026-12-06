@@ -1,6 +1,6 @@
 /* =========================================================
    IronPulse Gym - Shared External Stylesheet (style.css)
-   Written with clean, easy-to-understand CSS for BCA Sem 1
+   Written with clean CSS & simple color names for BCA Sem 1
    ========================================================= */
 
 /* 1. Reset default browser margins & paddings */
@@ -13,8 +13,8 @@
 /* 2. Base Body Styling */
 body {
     font-family: 'Segoe UI', Arial, sans-serif;
-    background-color: #0f172a; /* Dark slate background */
-    color: #f1f5f9;            /* Light text for high contrast */
+    background-color: black;
+    color: white;
     line-height: 1.6;
 }
 
@@ -27,8 +27,8 @@ body {
 
 /* 4. Header & Navigation Bar (Flexbox) */
 header {
-    background-color: #1e293b;
-    border-bottom: 3px solid #f97316; /* Energetic orange accent */
+    background-color: darkslategray;
+    border-bottom: 3px solid orangered;
     padding: 15px 0;
     position: sticky;
     top: 0;
@@ -46,13 +46,13 @@ header {
 .logo {
     font-size: 26px;
     font-weight: bold;
-    color: #ffffff;
+    color: white;
     text-decoration: none;
     letter-spacing: 1px;
 }
 
 .logo span {
-    color: #f97316;
+    color: orange;
 }
 
 .nav-links {
@@ -64,7 +64,7 @@ header {
 
 .nav-links a {
     text-decoration: none;
-    color: #cbd5e1;
+    color: lightgray;
     font-weight: 600;
     padding: 8px 14px;
     border-radius: 6px;
@@ -73,14 +73,14 @@ header {
 
 .nav-links a:hover,
 .nav-links a.active {
-    background-color: #f97316;
-    color: #ffffff;
+    background-color: orangered;
+    color: white;
 }
 
 /* 5. Hero Section (Used on Home Page) */
 .hero {
-    /* Dark gradient overlay makes white text easy to read over the image */
-    background-image: linear-gradient(rgba(15, 23, 42, 0.72), rgba(15, 23, 42, 0.85)),
+    /* Semi-transparent black overlay makes white text easy to read over the image */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.85)),
                       url('../images/hero-gym.jpg');
     background-size: cover;
     background-position: center;
@@ -90,45 +90,45 @@ header {
 
 .hero h1 {
     font-size: 46px;
-    color: #ffffff;
+    color: white;
     margin-bottom: 16px;
 }
 
 .hero h1 span {
-    color: #f97316;
+    color: orange;
 }
 
 .hero p {
     font-size: 18px;
-    color: #e2e8f0;
+    color: lightgray;
     max-width: 650px;
     margin: 0 auto 28px auto;
 }
 
 /* 6. Page Banner (Used on Inner Pages) */
 .page-banner {
-    background-color: #1e293b;
+    background-color: darkslategray;
     text-align: center;
     padding: 50px 20px;
-    border-bottom: 1px solid #334155;
+    border-bottom: 1px solid gray;
 }
 
 .page-banner h1 {
     font-size: 36px;
-    color: #f97316;
+    color: orange;
     margin-bottom: 10px;
 }
 
 .page-banner p {
-    color: #cbd5e1;
+    color: lightgray;
     font-size: 16px;
 }
 
 /* 7. Buttons */
 .btn {
     display: inline-block;
-    background-color: #f97316;
-    color: #ffffff;
+    background-color: orangered;
+    color: white;
     text-decoration: none;
     padding: 12px 26px;
     border-radius: 6px;
@@ -140,20 +140,21 @@ header {
 }
 
 .btn:hover {
-    background-color: #ea580c;
+    background-color: red;
     transform: translateY(-2px);
 }
 
 .btn-outline {
     background-color: transparent;
-    border: 2px solid #f97316;
-    color: #f97316;
+    border: 2px solid orange;
+    color: orange;
     margin-left: 10px;
 }
 
 .btn-outline:hover {
-    background-color: #f97316;
-    color: #ffffff;
+    background-color: orangered;
+    border-color: orangered;
+    color: white;
 }
 
 /* 8. Sections & Headings */
@@ -164,13 +165,13 @@ header {
 .section-title {
     text-align: center;
     font-size: 30px;
-    color: #ffffff;
+    color: white;
     margin-bottom: 12px;
 }
 
 .section-subtitle {
     text-align: center;
-    color: #94a3b8;
+    color: silver;
     margin-bottom: 40px;
 }
 
@@ -183,8 +184,8 @@ header {
 }
 
 .card {
-    background-color: #1e293b;
-    border: 1px solid #334155;
+    background-color: darkslategray;
+    border: 1px solid gray;
     border-radius: 10px;
     overflow: hidden;
     flex: 1 1 300px;
@@ -194,7 +195,7 @@ header {
 
 .card:hover {
     transform: translateY(-5px);
-    border-color: #f97316;
+    border-color: orangered;
 }
 
 .card img {
@@ -211,12 +212,12 @@ header {
 
 .card-body h3 {
     font-size: 20px;
-    color: #f97316;
+    color: orange;
     margin-bottom: 10px;
 }
 
 .card-body p {
-    color: #cbd5e1;
+    color: lightgray;
     font-size: 15px;
 }
 
@@ -234,12 +235,12 @@ header {
 
 .split-text h2 {
     font-size: 28px;
-    color: #f97316;
+    color: orange;
     margin-bottom: 14px;
 }
 
 .split-text p {
-    color: #cbd5e1;
+    color: lightgray;
     margin-bottom: 15px;
 }
 
@@ -250,14 +251,14 @@ header {
 .split-image img {
     width: 100%;
     border-radius: 10px;
-    border: 2px solid #334155;
+    border: 2px solid gray;
     display: block;
 }
 
 /* Styled Bullet List */
 .feature-list {
     list-style-position: inside;
-    color: #e2e8f0;
+    color: white;
     margin-top: 10px;
 }
 
@@ -273,7 +274,7 @@ header {
 table {
     width: 100%;
     border-collapse: collapse;
-    background-color: #1e293b;
+    background-color: darkslategray;
     border-radius: 8px;
     overflow: hidden;
 }
@@ -281,27 +282,27 @@ table {
 th, td {
     padding: 14px 16px;
     text-align: left;
-    border-bottom: 1px solid #334155;
+    border-bottom: 1px solid gray;
 }
 
 th {
-    background-color: #f97316;
-    color: #ffffff;
+    background-color: orangered;
+    color: white;
     font-size: 16px;
 }
 
 tr:nth-child(even) {
-    background-color: #162032;
+    background-color: black;
 }
 
 tr:hover {
-    background-color: #273549;
+    background-color: dimgray;
 }
 
 /* 12. Membership Pricing Cards */
 .plan-card {
-    background-color: #1e293b;
-    border: 2px solid #334155;
+    background-color: darkslategray;
+    border: 2px solid gray;
     border-radius: 10px;
     padding: 30px 24px;
     flex: 1 1 280px;
@@ -310,14 +311,14 @@ tr:hover {
 }
 
 .plan-card.popular {
-    border-color: #f97316;
-    background-color: #243047;
+    border: 3px solid orangered;
+    background-color: darkslategray;
 }
 
 .badge {
     display: inline-block;
-    background-color: #f97316;
-    color: #ffffff;
+    background-color: orangered;
+    color: white;
     font-size: 12px;
     font-weight: bold;
     padding: 4px 12px;
@@ -334,13 +335,13 @@ tr:hover {
 .price {
     font-size: 36px;
     font-weight: bold;
-    color: #f97316;
+    color: orange;
     margin-bottom: 18px;
 }
 
 .price span {
     font-size: 15px;
-    color: #94a3b8;
+    color: silver;
     font-weight: normal;
 }
 
@@ -352,28 +353,28 @@ tr:hover {
 
 .plan-features li {
     padding: 8px 0;
-    border-bottom: 1px solid #334155;
-    color: #cbd5e1;
+    border-bottom: 1px solid gray;
+    color: lightgray;
 }
 
 /* 13. Contact & Registration Form */
 .form-box {
-    background-color: #1e293b;
+    background-color: darkslategray;
     padding: 30px;
     border-radius: 10px;
-    border: 1px solid #334155;
+    border: 1px solid gray;
     flex: 1 1 350px;
 }
 
 .form-box h2 {
-    color: #f97316;
+    color: orange;
     margin-bottom: 18px;
 }
 
 .contact-photo {
     width: 100%;
     border-radius: 10px;
-    border: 2px solid #334155;
+    border: 2px solid gray;
     margin-top: 24px;
     display: block;
 }
@@ -386,7 +387,7 @@ tr:hover {
     display: block;
     margin-bottom: 6px;
     font-weight: 600;
-    color: #e2e8f0;
+    color: white;
 }
 
 .form-group input,
@@ -395,9 +396,9 @@ tr:hover {
     width: 100%;
     padding: 10px 12px;
     border-radius: 6px;
-    border: 1px solid #475569;
-    background-color: #0f172a;
-    color: #ffffff;
+    border: 1px solid gray;
+    background-color: black;
+    color: white;
     font-size: 15px;
 }
 
@@ -405,20 +406,20 @@ tr:hover {
 .form-group select:focus,
 .form-group textarea:focus {
     outline: none;
-    border-color: #f97316;
+    border-color: orangered;
 }
 
 /* 14. Footer */
 footer {
-    background-color: #0b1120;
+    background-color: black;
     text-align: center;
     padding: 25px 15px;
-    border-top: 2px solid #1e293b;
-    color: #94a3b8;
+    border-top: 2px solid darkslategray;
+    color: silver;
     margin-top: 40px;
 }
 
 footer span {
-    color: #f97316;
+    color: orange;
     font-weight: bold;
 }
